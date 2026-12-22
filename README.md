@@ -1,4 +1,4 @@
-# OopTask
+# OOP tapşırıqları: Order, Person, Student
 
 C# (.NET 10) ilə yazılmış OOP tapşırıqları.
 
